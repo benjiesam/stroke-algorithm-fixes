@@ -1,0 +1,5 @@
+"band","patients","strokes","age_only","logit_default","xgb_fixed"
+"All ages",5109,249,0.8336,0.8388,0.8447
+"18 and over",4253,247,0.8057,0.8122,0.8171
+"50 and over",2210,229,0.6727,0.6902,0.7032
+"65 and over",1027,159,0.6046,0.6184,0.6181

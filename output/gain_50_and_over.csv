@@ -1,0 +1,2 @@
+"band","comparison","d_auc","lo","hi"
+"50 and over","xgb_fixed minus age_only",0.0305,0.0067,0.0539

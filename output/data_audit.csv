@@ -1,0 +1,10 @@
+"item","value"
+"patients",5110
+"strokes",249
+"bmi_missing",201
+"stroke_rate_bmi_missing",0.199
+"stroke_rate_bmi_present",0.0426
+"odds_ratio_bmi_missing_adjusted",3.7133
+"or_lo",2.4574
+"or_hi",5.6111
+"strokes_under_40",8
