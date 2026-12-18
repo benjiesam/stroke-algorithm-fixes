@@ -107,3 +107,7 @@ Run both from the project folder. The full run took about 12 minutes on two core
 | `R/03_evaluate.R` | Scores, intervals, data audit |
 | `R/04_figures.R` | Figures |
 | `output/` | Result tables as CSV |
+
+## AI use
+
+I used AI coding tools (Claude, by Anthropic) to write much of the R code and this README, and I checked each result against the data myself.
